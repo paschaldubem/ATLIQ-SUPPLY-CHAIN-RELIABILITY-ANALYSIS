@@ -105,7 +105,7 @@ Each table’s descriptions and corresponding entity relationship diagrams are a
 
 ### DATA PIPELINE
 
-The automated n8n workflow architecture below, which is responsible for ingesting raw transactional data and its migration from Gmail to the PostgreSQL database hosted on the cloud using Supabase, can be downloaded HERE in JSON 
+The automated n8n workflow architecture below, which is responsible for ingesting raw transactional data and its migration from Gmail to the PostgreSQL database hosted on the cloud using Supabase, can be downloaded [HERE](https://github.com/paschaldubem/ATLIQ-SUPPLY-CHAIN-RELIABILITY-ANALYSIS/blob/main/ATLIQ%20SUPPLYCHAIN%20DATA%20MIGRATION%20n8n%20WORKFLOW.json) in JSON 
 
 <img width="1654" height="907" alt="Screenshot 2025-11-11 012626" src="https://github.com/user-attachments/assets/f8c5478c-9488-4ca0-b02e-274aedc03079" />
 
